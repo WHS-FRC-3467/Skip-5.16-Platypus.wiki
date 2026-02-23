@@ -29,7 +29,7 @@
     4. Swerve Drivebase - [our Javadoc](https://whs-frc-3467.github.io/Skip-5.16/frc/robot/subsystems/drive/package-summary.html)
 6. Our FRC code structure
     1. Map/diagram of our pre-2025 codebase structure  (To be written)
-    2. Map/diagram of our current codebase structure:
+    2. Map/diagram of our current codebase structure: ![diagram by Slopbot](https://raw.githubusercontent.com/wiki/WHS-FRC-3467/Skip-5.16/Skip-5-16-diagram.png)
 7. Hardware
     1. Control Systems [Overview](https://docs.google.com/presentation/d/1oH3wrf4kHmVhaoksdAQJp5-983UHT3cuqbSJLaz6AGw/edit?slide=id.g1ed269bbcad_0_10#slide=id.g1ed269bbcad_0_10)- understand the basics of the hardware
     2. Imaging the RoboRIO: #7 on [Setting Up your IDE and RoboRIO](https://docs.google.com/document/d/1k1FCyYKPsgIJWPmhvgV1pbOFIdoyl16wkhBgiX5z_BI/edit?tab=t.0)
