@@ -1,7 +1,7 @@
 # Setup  
 Setup process for WPILib VS Code, FRC game software, and other useful tools
 
-> **Recommended:** Install everything **before build season** and verify it opens correctly. Restart your computer after major installs.
+> **Recommended:** Install the new version of FRC software **at the start of build season** on team computers and verify it opens correctly. Restart your computer after major installs.
 
 ---
 
@@ -59,7 +59,7 @@ After installation:
 
 ---
 
-### Git Setup in VS Code
+### Git Setup in VS Code - can install this before build season
 
 Git is used for version control and collaboration.
 
@@ -127,7 +127,7 @@ If we did not already add AdvantageKit to the robot project,Follow the repositor
 ## Phoenix Tuner X
 Phoenix Tuner X is used to configure and update CTRE motor controllers (Talon FX, CANcoder, etc.).
 - Download from CTRE’s website:
-👉 https://store.ctr-electronics.com/software/
+👉 https://docs.ctr-electronics.com/
 
 - Install Phoenix Tuner X
 - Connect to the robot via USB or Ethernet
@@ -142,3 +142,5 @@ The configuration tool for Grapple Robotics products such as the LaserCAN! It's 
 Download from the official repository:
 - 👉 https://github.com/GrappleRobotics/GrappleHook/releases
 - Look for Assets. The Windows version looks like: `GrappleHook_25.0.5_x64-setup.exe`
+
+Important: A lot of these applications update once or more during the build season. Navigate to their official documentation or github to download the latest release.
